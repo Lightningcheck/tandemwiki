@@ -2,7 +2,9 @@
 
 ## Gameplay
 
-- [Ranks](/Gameplay/Ranks)
+- [Ranks](/gameplay/ranks)
+- [Seedfilter](/gampeplay/seedfilter)
+- [Standardization](/gameplay/standardization)
 
 ## Links
 
