@@ -1,12 +1,13 @@
-# Ranks
+# Ranked System
+## Ranks 
+In MCSR Tandem, there are 8 main ranks to show a player's skill level. From lowest to highest, there's Flint < Clay < Prismarine < Magma < Spectral < Crystal < Undying < Wither.
 
-| Rank |
-|---|
-| Flint I, II, III |
-| Clay I, II, III |
-| Prismarine I, II, III |
-| Magma I, II, III |
-| Spectral I, II, III |
-| Crystal I, II, III |
-| Undying |
-| Wither |
+Each rank up to and including **Crystal** is divided into 3 more tiers (I < II < III), as shown below. A player needs 100 RR to go from one tier to the next, and going past tier III will put you into the next rank. 
+<!-- If there's a better way to do this table, do it! -->
+| Tier | Flint | Clay | Prismarine | Magma | Spectral | Crystal |
+| :--: | :---: | :--: | :--------: | :---: | :------: | :-----: |
+| I | <img src="./img/flint1.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/clay1.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/prismarine1.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/magma1.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/spectral1.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/crystal1.png" style="image-rendering:pixelated; vertical-align: middle;"> |
+| II | <img src="./img/flint2.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/clay2.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/prismarine2.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/magma2.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/spectral2.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/crystal2.png" style="image-rendering:pixelated; vertical-align: middle;"> |
+| III | <img src="./img/flint3.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/clay3.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/prismarine3.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/magma3.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/spectral3.png" style="image-rendering:pixelated; vertical-align: middle;"> | <img src="./img/crystal3.png" style="image-rendering:pixelated; vertical-align: middle;"> |
+
+**Undying** <img src="./img/undying.png" style="image-rendering:pixelated; vertical-align: sub;"> and **Wither** <img src="./img/wither.gif" style="image-rendering:pixelated; vertical-align: sub;"> have no tiers, meaning players can go beyond 100 RR. Instead, these apex ranks use a leaderboard system, where the top 10 players above 200 RR in Undying make up the Wither rank.
