@@ -8,5 +8,8 @@
 | Magma | ![Magma 1 rank icon](./png/ranks/magma1.png) | ![Magma 2 rank icon](./png/ranks/magma2.png) | ![Magma 3 rank icon](./png/ranks/magma3.png) |
 | Spectral | ![Spectral 1 rank icon](./png/ranks/spectral1.png) | ![Spectral 2 rank icon](./png/ranks/spectral2.png) | ![Spectral 3 rank icon](./png/ranks/spectral3.png) |
 | Crystal | ![Crystal 1 rank icon](./png/ranks/crystal1.png) | ![Crystal 2 rank icon](./png/ranks/crystal2.png) | ![Crystal 3 rank icon](./png/ranks/crystal3.png) |
+
+| Apex Rank | Icon |
+| --- | --- |
 | Undying | ![Undying rank icon](./png/ranks/undying.png) |
 | Wither | ![Wither rank icon](./png/ranks/wither.png) |
