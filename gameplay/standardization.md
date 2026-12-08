@@ -5,22 +5,22 @@ Between the 2 players on the same team all RNG is exactly the same. This page is
 - Barter chances for Obsidian are increased by ~35%
 - At least 6 Obsidian is guaranteed every 72 barters (8 Gold Blocks)
 - Exactly 3 Ender Pearl trades are guaranteed every 72 barters (8 Gold Blocks)
-- All players in the match have the same trades in the same order
+- All teams in the match have the same trades in the same order
 
 ## Item drops
 All item drop rates from mobs and blocks are standardized.
 
 ## Item Usage
-- Hunger effect rates from Rotten Flesh is standardized
-- Effects from Suspicious Stew are standardized
+- All status effects from food are standardized
   - Also, Suspicious Stew can never give Poison
 - Endermite spawn rates from Ender Pearl throws are standardized per dimension
 - Eye of Ender throw break rates are standardized
   - Also, the 2nd eye throw will never break
+- Projectile RNG is standardized per projectile
 
 ## Mob Behavior
 - Villager trade offers are standardized
-- Drowned never spawn with a held Trident
+- Drowned never spawn with a Trident
 - Elder Guardians never afflict the player with Mining Fatigue
 - Monsters and Bats do not spawn in Desert Temples
 - Monsters do not spawn in Bastion Remnants except built-in entities
@@ -32,9 +32,9 @@ All item drop rates from mobs and blocks are standardized.
 ## Mob Spawners
 - Magma Cube spawning positions and sizes are standardized 
 - Blaze spawning timings are standardized
-- Blaze spawning positions in spawners are standardized
+- Blaze spawning positions in Spawners are standardized
 ::: details Details about Spawner standardization logic
-The mod tries to attempt up to 4 spots in the spawner. These 4 spots are the same for both runners no matter which spawner. If any fire, block, entity or yourself is blocking the spot, you will NOT get that blaze. The time for these 4 spots to be chosen is the same, and thus this is why the blaze x,y,z are exactly the same as well. The 4 spots the mod tries to spawn are vanilla style, so it will have a large chance closer to the center of spawner.
+The mod tries to attempt up to 4 spots in the Spawner. These 4 spots are the same for both runners no matter which Spawner. If any fire, block, entity or yourself is blocking the spot, you will NOT get that blaze. The time for these 4 spots to be chosen is the same, and thus this is why the blaze x,y,z are exactly the same as well. The 4 spots the mod tries to spawn are vanilla style, so it will have a large chance closer to the center of Spawner.
 :::
 - Zombie Spawners are replaced with either a Skeleton Spawner or a Spider Spawner
 
